@@ -228,7 +228,7 @@ export default function StudioInquiryModal({
                       >
                         <p className="text-xs font-bold leading-tight">{tier.name}</p>
                         <p className="text-[11px] opacity-80 mt-0.5">${tier.monthlyIntro}/mo</p>
-                        <p className="text-[9px] opacity-70 mt-0.5">{tier.id === "autopilot" ? "Daily (30)" : `${tier.reelsPerMonth} Reels`}</p>
+                        <p className="text-[9px] opacity-70 mt-0.5">{tier.id === "autopilot" ? "15–30 Reels" : `${tier.reelsPerMonth} Reels`}</p>
                       </button>
                     );
                   })}
@@ -245,11 +245,19 @@ export default function StudioInquiryModal({
                   <div className="grid grid-cols-2 gap-2 text-[11px] text-zinc-400">
                     <div className="flex items-center gap-1.5">
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />
-                      <span>{activePlanObj.reelsPerMonth} Vertical Reels (30s – 60s per video)</span>
+                      <span>
+                        {activePlanObj.id === "autopilot"
+                          ? "15–30 Vertical Reels (Based on business needs)"
+                          : `${activePlanObj.reelsPerMonth} Vertical Reels (30s – 60s per video)`}
+                      </span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />
-                      <span>{activePlanObj.reelsPerMonth} Custom Cover Thumbnails</span>
+                      <span>
+                        {activePlanObj.id === "autopilot"
+                          ? "15–30 Custom Cover Thumbnails"
+                          : `${activePlanObj.reelsPerMonth} Custom Cover Thumbnails`}
+                      </span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />

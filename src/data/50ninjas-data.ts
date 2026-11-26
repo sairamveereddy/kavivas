@@ -247,7 +247,7 @@ export const FIFTY_NINJAS_DATA = {
     {
       step: "01",
       title: "Choose a Plan",
-      description: "Select Starter Ninja (4 Reels), Growth Ninja (12 Reels), Pro Ninja (20 Reels), or Autopilot Ninja (30 Reels + Full Page Control) based on your publishing velocity.",
+      description: "Select Starter Ninja (4 Reels), Growth Ninja (12 Reels), Pro Ninja (20 Reels), or Autopilot Ninja (15–30 Reels + Full Page Control) based on your publishing velocity.",
     },
     {
       step: "02",
@@ -425,10 +425,10 @@ export const FIFTY_NINJAS_DATA = {
       monthlyIntro: 499,
       discountPercent: 25,
       reelsPerMonth: 30,
-      frequency: "Daily (30 Reels / mo)",
-      description: "We will make you famous. Your personal branding is on us without you lifting a finger — complete page takeover, direct uploads, auto-DM mission & lead collection with your permission.",
+      frequency: "15 – 30 Reels / mo",
+      description: "We will make you famous. Your personal branding is on us without you lifting a finger — 15 to 30 Reels/mo based on business requirements, complete page takeover, direct uploads, auto-DM mission & lead collection with your permission.",
       features: [
-        "30 Ready-to-Post Vertical Reels / mo (Daily publishing, 30s – 60s per video)",
+        "15 to 30 Complete Ready-to-Post Vertical Reels / mo (Based on business requirements, up to 30 Reels, 30s – 60s per video)",
         "Full Instagram Account Control: We upload, schedule & publish directly to your page",
         "We Make You Famous: 100% hands-off personal branding with your authorized permission",
         "Complete Auto-DM Mission: We build and run your automated DM lead funnels",
@@ -599,7 +599,7 @@ export const FIFTY_NINJAS_DATA = {
     },
     {
       question: "How does the $499 Autopilot Ninja plan work? Do you manage my entire Instagram page?",
-      answer: "Yes! On the Autopilot plan ($499/mo after 25% discount with code FOUNDER, regular $665/mo), our team takes complete full-control management of your Instagram page with your permission. We write the scripts, produce 30 Reels (daily publishing), upload and schedule them directly to your account, build and manage your automated DM funnels, and collect all inbound leads and inquiries to route straight to your business. You always retain master login access to view analytics, post stories, and communicate whenever you want. Your personal branding is 100% on us without you lifting a finger — we will make you famous.",
+      answer: "Yes! On the Autopilot plan ($499/mo after 25% discount with code FOUNDER, regular $665/mo), our team takes complete full-control management of your Instagram page with your permission. We write the scripts, produce 15 to 30 Reels per month based on your specific business requirements (up to 30 Reels / daily posting), upload and schedule them directly to your account, build and manage your automated DM funnels, and collect all inbound leads and inquiries to route straight to your business. You always retain master login access to view analytics, post stories, and communicate whenever you want. Your personal branding is 100% on us without you lifting a finger — we will make you famous.",
       category: "studio",
     },
   ] as FaqItem[],

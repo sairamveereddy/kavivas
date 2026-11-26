@@ -230,7 +230,7 @@ export default function StudioSection({ onOpenStudio }: StudioSectionProps) {
                 Want Zero Work? Let Us Run Your Entire Instagram Page.
               </h5>
               <p className="text-xs sm:text-sm text-zinc-400 max-w-2xl font-normal leading-relaxed">
-                On the <strong className="text-white">Autopilot Ninja plan ($499/mo after discount with code <span className="font-mono text-emerald-400">FOUNDER</span> &bull; Regular $665/mo)</strong>, our team uploads all 30 Reels, sets up and runs your auto-DMs, and collects all inbound leads directly for your business. Your personal branding is completely on us without you lifting a finger &mdash; with your permission.
+                On the <strong className="text-white">Autopilot Ninja plan ($499/mo after discount with code <span className="font-mono text-emerald-400">FOUNDER</span> &bull; Regular $665/mo)</strong>, our team uploads 15 to 30 Reels per month (based on your business requirements), sets up and runs your auto-DMs, and collects all inbound leads directly for your business. Your personal branding is completely on us without you lifting a finger &mdash; with your permission.
               </p>
             </div>
             <button
