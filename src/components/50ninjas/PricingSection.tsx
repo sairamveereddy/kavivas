@@ -19,7 +19,7 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
 
   return (
     <section id="pricing" className="py-24 md:py-32 bg-black text-white border-b border-zinc-900">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-300 mb-4 shadow-sm">
@@ -52,14 +52,16 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
           </div>
         </div>
 
-        {/* 3 Pricing Cards */}
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        {/* 4 Pricing Cards */}
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
           {tiers.map((tier) => (
             <div
               key={tier.id}
-              className={`relative rounded-3xl p-8 flex flex-col justify-between transition-all duration-300 ${
+              className={`relative rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 ${
                 tier.popular
-                  ? "bg-zinc-900/90 border-2 border-white shadow-2xl shadow-black scale-100 lg:-translate-y-2"
+                  ? "bg-zinc-900/90 border-2 border-white shadow-2xl shadow-black scale-100 xl:-translate-y-2"
+                  : tier.id === "autopilot"
+                  ? "bg-gradient-to-b from-zinc-900 via-zinc-950 to-zinc-950 border-2 border-emerald-500/70 hover:border-emerald-400 shadow-2xl shadow-emerald-950/20 xl:-translate-y-2"
                   : "bg-zinc-950 border border-zinc-800 hover:border-zinc-700"
               }`}
             >
@@ -69,11 +71,17 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 </div>
               )}
 
+              {tier.id === "autopilot" && (
+                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-emerald-400 text-black text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider shadow-lg whitespace-nowrap">
+                  100% Autopilot • Full Page Control
+                </div>
+              )}
+
               <div>
                 {/* Header */}
                 <div className="flex items-center justify-between">
-                  <h3 className="text-xl font-bold text-white">{tier.name}</h3>
-                  <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-zinc-800 text-zinc-300 border border-zinc-700">
+                  <h3 className="text-lg font-bold text-white">{tier.name}</h3>
+                  <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-zinc-800 text-zinc-300 border border-zinc-700">
                     {tier.frequency}
                   </span>
                 </div>
@@ -86,10 +94,10 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 <div className="mt-6 flex flex-col gap-2">
                   <div className="flex items-baseline gap-3">
                     <div className="flex items-baseline">
-                      <span className="text-4xl sm:text-5xl font-bold tracking-tight text-white">
+                      <span className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
                         ${tier.monthlyIntro}
                       </span>
-                      <span className="text-sm text-zinc-400 font-medium ml-1.5">/month</span>
+                      <span className="text-xs text-zinc-400 font-medium ml-1">/month</span>
                     </div>
 
                     <div className="flex flex-col">
@@ -126,7 +134,7 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 <ul className="mt-6 space-y-3">
                   {tier.features.map((feat, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-xs text-zinc-300 font-normal leading-relaxed">
-                      <Check className="w-4 h-4 text-white shrink-0 mt-0.5" />
+                      <Check className={`w-4 h-4 shrink-0 mt-0.5 ${tier.id === "autopilot" ? "text-emerald-400" : "text-white"}`} />
                       <span>{feat}</span>
                     </li>
                   ))}
@@ -137,9 +145,11 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
               <div className="mt-8 pt-6 border-t border-zinc-800">
                 <button
                   onClick={() => onSelectPlan(tier.id)}
-                  className={`w-full py-3.5 px-6 rounded-full text-xs font-semibold flex items-center justify-center gap-2 transition-all cursor-pointer ${
+                  className={`w-full py-3.5 px-5 rounded-full text-xs font-semibold flex items-center justify-center gap-2 transition-all cursor-pointer ${
                     tier.popular
                       ? "bg-white hover:bg-zinc-200 text-black shadow-lg hover:scale-105"
+                      : tier.id === "autopilot"
+                      ? "bg-emerald-400 hover:bg-emerald-300 text-black font-bold shadow-lg hover:scale-105"
                       : "bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-800"
                   }`}
                 >

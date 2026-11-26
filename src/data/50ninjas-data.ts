@@ -247,7 +247,7 @@ export const FIFTY_NINJAS_DATA = {
     {
       step: "01",
       title: "Choose a Plan",
-      description: "Select Starter Ninja (4 Reels), Growth Ninja (12 Reels), or Pro Ninja (20 Reels) based on your publishing velocity.",
+      description: "Select Starter Ninja (4 Reels), Growth Ninja (12 Reels), Pro Ninja (20 Reels), or Autopilot Ninja (30 Reels + Full Page Control) based on your publishing velocity.",
     },
     {
       step: "02",
@@ -416,6 +416,33 @@ export const FIFTY_NINJAS_DATA = {
       priority: "Highest VIP Priority",
       idealFor: "Established brands & founders dominating their category",
     },
+    {
+      id: "autopilot",
+      name: "Autopilot Ninja",
+      badge: "Full Page Control • 100% Autopilot",
+      popular: false,
+      monthlyRegular: 499,
+      monthlyIntro: 374,
+      discountPercent: 25,
+      reelsPerMonth: 30,
+      frequency: "Daily (30 Reels / mo)",
+      description: "We will make you famous. Your personal branding is on us without you lifting a finger — complete page takeover, direct uploads, auto-DM mission & lead collection with your permission.",
+      features: [
+        "30 Ready-to-Post Vertical Reels / mo (Daily publishing, 30s – 60s per video)",
+        "Full Instagram Account Control: We upload, schedule & publish directly to your page",
+        "We Make You Famous: 100% hands-off personal branding with your authorized permission",
+        "Complete Auto-DM Mission: We build and run your automated DM lead funnels",
+        "End-to-End Lead Collection: We collect all prospect data & leads and deliver them to your business",
+        "You Retain Master Access: Full freedom to log in, view analytics, and chat anytime",
+        "Deep research, viral hooks & custom scripts tailored to build category authority & fame",
+        "Choose any AI service: Google Gemini, HeyGen, Runway, ElevenLabs, Kling & more",
+        "Dedicated VIP creative team handling every single thing from A to Z",
+        "Weekly performance reports & live lead routing straight to your CRM / inbox",
+      ],
+      revisions: 3,
+      priority: "White-Glove VIP (Same-Day)",
+      idealFor: "CEOs, founders & businesses wanting 100% hands-off fame & daily leads",
+    },
   ] as PricingTier[],
 
   agents: [
@@ -568,6 +595,11 @@ export const FIFTY_NINJAS_DATA = {
     {
       question: "Do you guarantee virality or follower numbers?",
       answer: "We guarantee world-class production consistency, high-retention hooks, and professional delivery. However, we do not promise synthetic virality, view numbers, or follower growth, as platform distribution depends on real audience engagement.",
+      category: "studio",
+    },
+    {
+      question: "How does the $499 Autopilot Ninja plan work? Do you manage my entire Instagram page?",
+      answer: "Yes! On the Autopilot plan ($499/mo regular, $374/mo with code FOUNDER), our team takes complete full-control management of your Instagram page with your permission. We write the scripts, produce 30 Reels (daily publishing), upload and schedule them directly to your account, build and manage your automated DM funnels, and collect all inbound leads and inquiries to route straight to your business. You always retain master login access to view analytics, post stories, and communicate whenever you want. Your personal branding is 100% on us without you lifting a finger — we will make you famous.",
       category: "studio",
     },
   ] as FaqItem[],

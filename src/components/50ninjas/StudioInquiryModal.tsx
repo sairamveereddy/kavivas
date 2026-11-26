@@ -212,7 +212,7 @@ export default function StudioInquiryModal({
                 </div>
 
                 {/* Plan Selector Tabs (Monochrome High Contrast) */}
-                <div className="mt-5 grid grid-cols-3 gap-2 p-1.5 rounded-2xl bg-zinc-900 border border-zinc-800">
+                <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-zinc-900 border border-zinc-800">
                   {tiers.map((tier) => {
                     const isSelected = currentPlan === tier.id;
                     return (
@@ -228,7 +228,7 @@ export default function StudioInquiryModal({
                       >
                         <p className="text-xs font-bold leading-tight">{tier.name}</p>
                         <p className="text-[11px] opacity-80 mt-0.5">${tier.monthlyIntro}/mo</p>
-                        <p className="text-[9px] opacity-70 mt-0.5">{tier.reelsPerMonth} Reels</p>
+                        <p className="text-[9px] opacity-70 mt-0.5">{tier.id === "autopilot" ? "Daily (30)" : `${tier.reelsPerMonth} Reels`}</p>
                       </button>
                     );
                   })}
@@ -257,8 +257,14 @@ export default function StudioInquiryModal({
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />
-                      <span>Auto-DM Copy &amp; Automation</span>
+                      <span>Auto-DM Setup &amp; Lead Funnels</span>
                     </div>
+                    {activePlanObj.id === "autopilot" && (
+                      <div className="col-span-2 mt-1 pt-1.5 border-t border-zinc-800/80 flex items-start gap-1.5 text-emerald-400 font-medium">
+                        <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                        <span>Full Page Control: We upload directly, run auto-DM missions &amp; collect all leads for your business. You retain full master access.</span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="mt-3 pt-2.5 border-t border-zinc-800/80 flex items-center justify-between text-[11px]">

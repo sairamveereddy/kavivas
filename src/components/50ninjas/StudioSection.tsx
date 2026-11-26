@@ -148,7 +148,7 @@ export default function StudioSection({ onOpenStudio }: StudioSectionProps) {
 
                   <div className="mt-6 pt-5 border-t border-zinc-900 flex items-center gap-2 text-xs text-zinc-400 font-mono">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Included in Starter, Growth &amp; Pro tiers</span>
+                    <span>Included in Starter, Growth, Pro &amp; Autopilot tiers</span>
                   </div>
                 </div>
               );
@@ -218,6 +218,30 @@ export default function StudioSection({ onOpenStudio }: StudioSectionProps) {
                 </div>
               );
             })}
+          </div>
+
+          {/* Autopilot Full-Control Callout */}
+          <div className="mt-8 p-6 rounded-3xl bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border border-emerald-500/40 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left shadow-xl">
+            <div className="space-y-1.5">
+              <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-950/70 border border-emerald-500/40 text-[10px] font-mono text-emerald-400 font-bold uppercase tracking-wider">
+                100% Hands-Off Autopilot Option
+              </div>
+              <h5 className="text-base sm:text-lg font-bold text-white">
+                Want Zero Work? Let Us Run Your Entire Instagram Page.
+              </h5>
+              <p className="text-xs sm:text-sm text-zinc-400 max-w-2xl font-normal leading-relaxed">
+                On the <strong className="text-white">$499 Autopilot Ninja plan</strong> ($374/mo with code <strong className="font-mono text-emerald-400">FOUNDER</strong>), our team uploads all 30 Reels, sets up and runs your auto-DMs, and collects all inbound leads directly for your business. Your personal branding is completely on us without you lifting a finger &mdash; with your permission.
+              </p>
+            </div>
+            <button
+              onClick={() => {
+                const el = document.getElementById("pricing");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+              className="shrink-0 px-6 py-3 rounded-full bg-emerald-400 hover:bg-emerald-300 text-black text-xs font-bold transition-all shadow-md hover:scale-105 cursor-pointer whitespace-nowrap"
+            >
+              View Autopilot Plan &rarr;
+            </button>
           </div>
         </div>
 
