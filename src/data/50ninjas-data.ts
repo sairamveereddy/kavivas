@@ -13,6 +13,7 @@ export interface PricingTier {
   revisions: number;
   priority: string;
   idealFor: string;
+  aiSubscriptionNote?: string;
 }
 
 export interface FaqItem {
@@ -347,10 +348,11 @@ export const FIFTY_NINJAS_DATA = {
       reelsPerMonth: 4,
       frequency: "1 Reel / week",
       description: "Perfect for busy professionals and emerging creators testing the waters of consistent personal branding.",
+      aiSubscriptionNote: "+ your AI tool subscription (from ~$29/mo)",
       features: [
         "4 Complete Ready-to-Post Instagram Reels / mo (30s – 60s based on requirements)",
         "Deep research & custom scriptwriting for each Reel",
-        "Choose any AI service: Google Gemini, HeyGen, Runway, etc.",
+        "Works with your AI tool of choice: Gemini, HeyGen, Runway (subscription paid by you)",
         "Dynamic animated subtitles & sound design",
         "Custom branded Reel covers / thumbnails",
         "Ready-to-paste captions with targeted hashtags",
@@ -368,16 +370,17 @@ export const FIFTY_NINJAS_DATA = {
       badge: "Most Popular",
       popular: true,
       monthlyRegular: 199,
-      monthlyIntro: 149,
+      monthlyIntro: 169,
       discountPercent: 25,
       reelsPerMonth: 12,
       frequency: "3 Reels / week",
       description: "Built for active influencers, startup founders, and advisors scaling audience engagement and authority.",
+      aiSubscriptionNote: "+ your AI tool subscription (from ~$29/mo)",
       features: [
         "12 Complete Ready-to-Post Instagram Reels / mo (30s – 60s based on requirements)",
         "Weekday topic recommendations & trend monitoring",
         "Custom scripts tailored to your specific audience tone",
-        "Choose any AI service: Google Gemini, HeyGen, Runway, ElevenLabs",
+        "Works with your AI tool of choice: Gemini, HeyGen, Runway, ElevenLabs (subscription paid by you)",
         "Advanced Remotion/FFmpeg motion graphics & transitions",
         "Custom branded thumbnails & story templates",
         "Captions, hashtags & full Auto-DM lead sequences",
@@ -400,10 +403,11 @@ export const FIFTY_NINJAS_DATA = {
       reelsPerMonth: 20,
       frequency: "5 Reels / week",
       description: "Complete hands-off content production for established personal brands, agencies, and high-growth ventures.",
+      aiSubscriptionNote: "+ your AI tool subscription (from ~$29/mo)",
       features: [
         "20 Complete Ready-to-Post Instagram Reels / mo (30s – 60s based on requirements)",
         "Dedicated daily topic research & competitor gap analysis",
-        "Choose any AI service: Google Gemini, HeyGen, Runway, Kling, Synthesia",
+        "Works with your AI tool of choice: Gemini, HeyGen, Runway, Kling, Synthesia (subscription paid by you)",
         "High-fidelity avatar & custom voice synthesis workflows",
         "Premium animation, b-roll layering & cinematic grading",
         "Custom high-CTR thumbnails and multi-format crops",
@@ -419,23 +423,23 @@ export const FIFTY_NINJAS_DATA = {
     {
       id: "autopilot",
       name: "Autopilot Ninja",
-      badge: "Full Page Control • 100% Autopilot",
+      badge: "100% AUTOPILOT · ALL AI TOOLS INCLUDED",
       popular: false,
       monthlyRegular: 665,
       monthlyIntro: 499,
       discountPercent: 25,
       reelsPerMonth: 30,
-      frequency: "15 – 30 Reels / mo",
-      description: "We will make you famous. Your personal branding is on us without you lifting a finger — 15 to 30 Reels/mo based on business requirements, complete page takeover, direct uploads, auto-DM mission & lead collection with your permission.",
+      frequency: "30 Reels / mo",
+      description: "Your personal brand on autopilot. 30 Reels a month, every AI tool included, posting handled for you, and auto-DM lead collection, with your approval at every step.",
       features: [
-        "15 to 30 Complete Ready-to-Post Vertical Reels / mo (Based on business requirements, up to 30 Reels, 30s – 60s per video)",
-        "Full Instagram Account Control: We upload, schedule & publish directly to your page",
-        "We Make You Famous: 100% hands-off personal branding with your authorized permission",
+        "All AI tools included: no extra subscriptions",
+        "30 Complete Ready-to-Post Vertical Reels / mo (30s – 60s each)",
+        "We schedule & publish for you: you approve every post first",
+        "Done-for-you personal branding: we plan, create, post and track results",
         "Complete Auto-DM Mission: We build and run your automated DM lead funnels",
         "End-to-End Lead Collection: We collect all prospect data & leads and deliver them to your business",
         "You Retain Master Access: Full freedom to log in, view analytics, and chat anytime",
         "Deep research, viral hooks & custom scripts tailored to build category authority & fame",
-        "Choose any AI service: Google Gemini, HeyGen, Runway, ElevenLabs, Kling & more",
         "Dedicated VIP creative team handling every single thing from A to Z",
         "Weekly performance reports & live lead routing straight to your CRM / inbox",
       ],

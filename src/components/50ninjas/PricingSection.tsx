@@ -73,7 +73,7 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
 
               {tier.id === "autopilot" && (
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-emerald-400 text-black text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider shadow-lg whitespace-nowrap">
-                  100% Autopilot • Full Page Control
+                  100% AUTOPILOT &middot; ALL AI TOOLS INCLUDED
                 </div>
               )}
 
@@ -92,7 +92,7 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
 
                 {/* Price Display */}
                 <div className="mt-6 flex flex-col gap-2">
-                  <div className="flex items-baseline gap-3">
+                  <div>
                     <div className="flex items-baseline">
                       <span className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
                         ${tier.monthlyIntro}
@@ -100,21 +100,20 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
                       <span className="text-xs text-zinc-400 font-medium ml-1">/month</span>
                     </div>
 
-                    <div className="flex flex-col">
-                      <span className="text-xs text-zinc-500 line-through font-mono">
-                        ${tier.monthlyRegular}/mo
-                      </span>
-                      <span className="text-[10px] text-zinc-500 font-mono">
-                        Regular price
-                      </span>
-                    </div>
+                    <p className="mt-1 text-[11px] text-zinc-400 font-normal leading-tight">
+                      Founder price &middot; first 10 clients &middot; goes up Mar 1, 2027
+                    </p>
+
+                    {tier.aiSubscriptionNote && (
+                      <p className="mt-0.5 text-[11px] text-zinc-500 font-normal leading-tight">
+                        {tier.aiSubscriptionNote}
+                      </p>
+                    )}
                   </div>
 
-                  {/* 25% OFF with code FOUNDER callout */}
+                  {/* Founder locked for life pill */}
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-[11px] w-fit">
-                    <span className="font-bold text-emerald-400">25% OFF</span>
-                    <span className="text-zinc-600">&bull;</span>
-                    <span>with code <strong className="font-mono text-white bg-zinc-800 px-1.5 py-0.5 rounded border border-zinc-700">FOUNDER</strong></span>
+                    <span>Founder pricing locked for life &middot; ends Feb 28, 2027</span>
                   </div>
                 </div>
 
@@ -126,7 +125,7 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
                   </div>
                   <div className="flex items-center justify-between text-[11px] text-zinc-300">
                     <span>Duration: <strong>30s – 60s per video</strong></span>
-                    <span className="text-zinc-500 font-sans">Based on requirements</span>
+                    <span className="text-zinc-500 font-sans">matched to your topic</span>
                   </div>
                 </div>
 
@@ -163,6 +162,11 @@ export default function PricingSection({ onSelectPlan }: PricingSectionProps) {
             </div>
           ))}
         </div>
+
+        {/* Centred note below pricing cards */}
+        <p className="mt-8 text-center text-xs text-zinc-400 font-normal max-w-3xl mx-auto leading-relaxed">
+          Prices in USD. Starter, Growth and Pro require your own AI tool subscription. Autopilot includes all tools. Billed monthly by Kavivas Tech Pvt Ltd. Cancel anytime.
+        </p>
 
         {/* AI Video Services & Platform Freedom Box */}
         <div className="mt-16 p-8 rounded-3xl bg-zinc-950 border border-zinc-800 flex flex-col md:flex-row gap-8 items-start">

@@ -228,7 +228,7 @@ export default function StudioInquiryModal({
                       >
                         <p className="text-xs font-bold leading-tight">{tier.name}</p>
                         <p className="text-[11px] opacity-80 mt-0.5">${tier.monthlyIntro}/mo</p>
-                        <p className="text-[9px] opacity-70 mt-0.5">{tier.id === "autopilot" ? "15–30 Reels" : `${tier.reelsPerMonth} Reels`}</p>
+                        <p className="text-[9px] opacity-70 mt-0.5">{tier.reelsPerMonth} Reels</p>
                       </button>
                     );
                   })}
@@ -247,7 +247,7 @@ export default function StudioInquiryModal({
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />
                       <span>
                         {activePlanObj.id === "autopilot"
-                          ? "15–30 Vertical Reels (Based on business needs)"
+                          ? "30 Vertical Reels (30s – 60s each)"
                           : `${activePlanObj.reelsPerMonth} Vertical Reels (30s – 60s per video)`}
                       </span>
                     </div>
@@ -255,7 +255,7 @@ export default function StudioInquiryModal({
                       <Check className="w-3.5 h-3.5 text-white shrink-0" />
                       <span>
                         {activePlanObj.id === "autopilot"
-                          ? "15–30 Custom Cover Thumbnails"
+                          ? "30 Custom Cover Thumbnails"
                           : `${activePlanObj.reelsPerMonth} Custom Cover Thumbnails`}
                       </span>
                     </div>
@@ -275,12 +275,12 @@ export default function StudioInquiryModal({
                     )}
                   </div>
 
-                  <div className="mt-3 pt-2.5 border-t border-zinc-800/80 flex items-center justify-between text-[11px]">
+                  <div className="mt-3 pt-2.5 border-t border-zinc-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px]">
                     <span className="text-zinc-400">
-                      Regular: <span className="line-through font-mono">${activePlanObj.monthlyRegular}/mo</span>
+                      Founder price &middot; first 10 clients &middot; goes up Mar 1, 2027
                     </span>
-                    <span className="font-mono text-emerald-400 font-semibold bg-emerald-950/50 border border-emerald-800/40 px-2 py-0.5 rounded">
-                      25% OFF with code FOUNDER
+                    <span className="font-mono text-emerald-400 font-semibold bg-emerald-950/50 border border-emerald-800/40 px-2 py-0.5 rounded w-fit">
+                      Founder pricing locked for life &middot; ends Feb 28, 2027
                     </span>
                   </div>
                 </div>
